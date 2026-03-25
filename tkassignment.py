@@ -8,7 +8,7 @@ class EmployeeSystem:
     def __init__(self, root):
         self.root = root
         self.root.title("Employee Registration System")
-        self.root.geometry("500x500")
+        self.root.geometry("600x650")
 
     
     
@@ -54,7 +54,7 @@ class EmployeeSystem:
             tk.Button(root, text=text, command=cmd, width=20).pack(pady=3)
 
         # Display Area
-        self.text_area = tk.Text(root, height=8, width=60)
+        self.text_area = tk.Text(root, height=10, width=65)
         self.text_area.pack(pady=10)
 
     def get_fields(self):

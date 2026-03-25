@@ -8,7 +8,7 @@ class EmployeeSystem:
     def __init__(self, root):
         self.root = root
         self.root.title("Employee Registration System")
-        self.root.geometry("600x650")
+        self.root.geometry("600x650") 
 
     
     
